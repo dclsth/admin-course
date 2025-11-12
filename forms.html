@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambah Kursus</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+</head>
+</head>
+<body>
+    <div class="container mt-4"> 
+        <div class="row justify-content-center"> 
+            <div class="col-md-8"> 
+                <div class="card"> 
+                    <div class="card-header bg-primary text-white"> 
+                        <h4 class="mb-0 text-center">Tambah Kursus Baru</h4> 
+                    </div> 
+
+                    <div class="card-body"> 
+                        <form> 
+                            <!-- Row untuk Nama --> 
+                            <div class="row mb-3"> 
+                                <div class="col-md-6"> 
+                                    <label for="namakursus" class="form-label">Nama Kursus <span class="text-danger">*</span> </label>
+                                    
+                                    <input type="text" class="form-control" id="namakursus" required> 
+                                </div> 
+            
+ 
+ 
+                            <!-- Program Studi --> 
+                            <div class="mb-3"> 
+                                <label for="kategori" class="form-label">Kategori Kursus</label> 
+                                <select class="form-select" id="kategori" required> 
+                                    <option value="">Pilih Kategori Kursus</option> 
+                                    <option value="pemrograman">Pemrograman</option> 
+                                    <option value="bahasaasing">Bahasa Asing</option> 
+                                    <option value="matermatika">Matematika</option> 
+                                    <option value="IPS">IPS</option> 
+                                </select> 
+                            </div> 
+ 
+                            <div class="mb-3"> 
+                                <label for="address" class="form-label">Deskripsi</label> 
+                                <textarea class="form-control" id="address" rows="2"></textarea> 
+                            </div> 
+ 
+                            <!-- Checkbox --> 
+                            <div class="mb-3"> 
+                                <label class="form-label">Jadwal Kursus</label> 
+                                <div class="form-check"> 
+                                    <input class="form-check-input" type="checkbox" id="senin"> 
+                                    <label class="form-check-label" 
+                                    for="senin">Senin</label> 
+                                </div> 
+                                <div class="form-check"> 
+                                    <input class="form-check-input" type="checkbox" id="selasa"> 
+                                    <label class="form-check-label" 
+                                    for="selasa">Selasa</label> 
+                                </div> 
+                                <div class="form-check"> 
+                                    <input class="form-check-input" type="checkbox" id="rabu"> 
+                                    <label class="form-check-label" 
+                                    for="rabu">Rabu</label> 
+                                </div> 
+                                <div class="form-check"> 
+                                    <input class="form-check-input" type="checkbox" id="kamis"> 
+                                    <label class="form-check-label" 
+                                    for="kamis">Kamis</label> 
+                                </div> 
+                                <div class="form-check"> 
+                                    <input class="form-check-input" type="checkbox" id="jumat"> 
+                                    <label class="form-check-label" 
+                                    for="jumat">Jumat</label> 
+                                </div> 
+                                <div class="form-check"> 
+                                    <input class="form-check-input" type="checkbox" id="sabtu"> 
+                                    <label class="form-check-label" 
+                                    for="sabtu">Sabtu</label> 
+                                </div> 
+                            </div> 
+
+                            <div class="mb-3"> 
+                                <label for="skillRange" class="form-label">Jumlah Murid: <span 
+                                id="skillValue">50</span></label> 
+                                <input type="range" class="form-range" id="skillRange" min="0" max="100" value="50"> 
+                            </div>
+ 
+ 
+                            <!-- Submit Buttons --> 
+                            <div class="d-grid gap-2 d-md-flex justify-content-md-end"> 
+                                <button type="reset" class="btn btn-secondary me-md-2">Reset</button> 
+                                <button type="submit" class="btn btn-primary">Tambah</button> 
+                            </div> 
+                            
+                        </form> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+    </div> 
+
+    <script> 
+        document.getElementById('skillRange').addEventListener('input', function() { 
+            document.getElementById('skillValue').textContent = this.value; 
+        }); 
+    </script> 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script> 
+</body> 
+</body>
+</html>

@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ruangguru</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="dashboard.html">
+                <img src="photo/logo.png" alt="Logo" width="100">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"> 
+                <span class="navbar-toggler-icon"></span> 
+            </button> 
+
+            <div class="collapse navbar-collapse mx-auto" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item text-center">
+                        <a class="nav-link" href="#dashboard">Dashboard</a>
+                    </li>
+
+                    <li class="nav-item text-center">
+                        <a class="nav-link" href="#kursus">Kursus</a>
+                    </li>
+
+                    <li class="nav-item text-center">
+                        <a class="nav-link" href="#">Siswa</a>
+                    </li>
+
+                    <li class="nav-item text-center">
+                        <a class="nav-link" href="#">Laporan</a>
+                    </li>
+
+                    <li class="nav-item text-center">
+                        <a class="nav-link" href="#">Pengaturan</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex mt-1" role="search"> 
+                    <input class="form-control me-2" type="search" placeholder="Cari..."> 
+                    <button class="btn btn-outline-light" type="submit">Cari</button> 
+                </form> 
+
+                <ul class="navbar-nav mt-1">
+                    <li class="nav-item d-flex align-items-end ms-3">
+                        <li class="nav-item dropdown"> 
+                            <a class="nav-link dropdown-toggle text-white text-center" href="#" data-bs-toggle="dropdown"> 
+                                <i class="bi bi-person text-center"></i> 
+                                Admin 
+                            </a>
+
+                            <ul class="dropdown-menu"> 
+                                <li><a class="dropdown-item" href="formsprofile.html">Profil</a></li>
+                                <li><a class="dropdown-item" href="#">Pengaturan</a></li> 
+                                <li><hr class="dropdown-divider"></li> 
+                                <li><a class="dropdown-item" href="#">Logout</a></li> 
+                            </ul> 
+                    </li>
+                </ul>    
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <nav class="col-4 col-md-3 col-lg-2 sidebar d-flex flex-column align-items-start bg-light min-vh-100 navi1">
+                <div class="row py-4">
+                    <a href="#dashboard" class="py-3 mt-3 navi"><i class="bi bi-speedometer2 mx-2 ps-2"></i> Dashboard
+                    </li> <span class="badge bg-danger rounded-pill ms-3">1</span> </a>
+                    <a href="#kursus" class="py-3 navi"><i class="bi bi-book mx-2 ps-2"></i> Kursus Aktif
+                    <span class="badge bg-danger rounded-pill ms-2">3</span></a>
+                    <a href="#tugas" class="py-3 navi"><i class="bi bi-newspaper mx-2 ps-2"></i> Tugas
+                    <span class="badge bg-danger rounded-pill ms-2">3</span></a>
+                    <a href="#diskusi" class="py-3 navi"><i class="bi bi-person-workspace mx-2 ps-2"></i> Diskusi
+                    <span class="badge bg-danger rounded-pill ms-2">3</span></a>
+                    <a href="#bantuan" class="py-3 navi"><i class="bi bi-list mx-2 ps-2"></i> Bantuan
+                    <span class="badge bg-danger rounded-pill ms-2">3</span></a>
+                </div>
+            </nav> 
+            
+           <main class="col-12 col-md-9 col-lg-10 content">
+                <div class="container d-flex flex-column min-vh-100">
+                    <div class="p-4 text-center mt-5" id="dashboard">
+                        <h1>Selamat Datang, Rada!</h1>
+                        <p>Pantau terus aktivitas murid melalui statistik!</p>
+                    </div>
+
+                    <div class="container">
+                        <div class="row d-flex rounded-4 align-items-center justify-content-center mt-4">
+                            <div class=" container col-3 bg-biru mx-4 pt-2 rounded-4 d-flex align-items-center justify-content-center">
+                                <div class="column text-center">
+                                    <img src="photo/1.png" width="80px" style="filter: invert(100%);" class="img">
+                                    <h4 class="text-white pt-2"> Total Siswa </h4>
+                                    <h5 class="text-white py-3"> 120 </h5>
+                                </div>
+                            </div>
+
+                            <div class=" container col-3 bg-warning mx-4 pt-2 rounded-4 d-flex align-items-center justify-content-center">
+                                <div class="column text-center">
+                                    <img src="photo/2.png" width="80px" style="filter: invert(100%);" class="img">
+                                    <h4 class="text-white pt-2"> Kursus Aktif </h4>
+                                    <h5 class="text-white py-3"> 10 </h5>
+                                </div>
+                            </div>
+
+                            <div class=" container col-3 bg-danger mx-4 pt-2 rounded-4 d-flex align-items-center justify-content-center">
+                                <div class="column text-center">
+                                    <img src="photo/3.png" width="80px" style="filter: invert(100%);" class="img">
+                                    <h4 class="text-white pt-2"> Tugas Terkirim </h4>
+                                    <h5 class="text-white py-3"> 210 </h5>
+                                </div>
+                            </div>
+
+                            <div class="pt-5 mt-5" id="kursus">
+                                <h3 class="text-center">Kursus Aktif</h3>
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-9">
+                                            <button class="btn btn-primary ms-1 p-2"><a href="forms.html" target="_blank" class="text-white text-decoration-none">Tambah Kursus Baru</a></button>
+                                        </div>
+
+                                        <div class="col-3">
+                                            <div class="dropdown mt-3">
+                                                <a class="dropdown-toggle text-decoration-none" href="#" data-bs-toggle="dropdown">
+                                                    <i class="bi bi-filter"></i>
+                                                    Cari Berdasarkan Hari
+                                                </a>
+
+                                                <ul class="dropdown-menu">
+                                                    <li><a class="dropdown-item" href="#">Senin</a></li>
+                                                    <li><a class="dropdown-item" href="#">Selasa</a></li>
+                                                    <li><a class="dropdown-item" href="#">Rabu</a></li>
+                                                    <li><a class="dropdown-item" href="#">Kamis</a></li>
+                                                    <li><a class="dropdown-item" href="#">Jumat</a></li>
+                                                    <li><a class="dropdown-item" href="#">Sabtu</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+
+                                <table class="table table-light text-center mt-3">
+                                    <thead class="fw-bold">
+                                        <tr>
+                                            <td>No</td>
+                                            <td>Kursus</td>
+                                            <td>Jadwal</td>
+                                            <td>Jumlah Murid</td>
+                                            <td>Tugas</td>
+                                            <td>Edit</td>
+
+                                        </tr>
+                                    </thead>
+
+                                        <tr>
+                                            <td>1</td>
+                                            <td>Pemrograman JavaScript</td>
+                                            <td>Senin dan Rabu</td>
+                                            <td>25</td>
+                                            <td>3</td>
+                                            <td> 
+                                                <div class="dropdown bg-primary py-1 rounded-1"> 
+                                                <a class="nav-link dropdown-toggle text-white text-center" href="#" data-bs-toggle="dropdown">Edit</a>
+                                                    <ul class="dropdown-menu"> 
+                                                        <li><a class="dropdown-item" href="#">Edit</a></li>
+                                                        <li><a class="dropdown-item" href="#">Hapus</a></li>
+                                                        <li><a class="dropdown-item" href="#">Lihat</a></li> 
+                                                    </ul> 
+                                            </td>   
+                                        </tr>
+
+                                        <tr>
+                                            <td>2</td>
+                                            <td>Pemrograman C++</td>
+                                            <td>Senin dan Sabtu</td>
+                                            <td>30</td>
+                                            <td>5</td>
+                                            <td> 
+                                                <div class="dropdown bg-primary py-1 rounded-1"> 
+                                                <a class="nav-link dropdown-toggle text-white text-center" href="#" data-bs-toggle="dropdown">Edit</a>
+                                                    <ul class="dropdown-menu"> 
+                                                        <li><a class="dropdown-item" href="#">Edit</a></li>
+                                                        <li><a class="dropdown-item" href="#">Hapus</a></li>
+                                                        <li><a class="dropdown-item" href="#">Lihat</a></li> 
+                                                    </ul> 
+                                            </td>   
+                                        </tr>
+
+                                        <tr>
+                                            <td>3</td>
+                                            <td>Pemrograman C#</td>
+                                            <td>Rabu dan Sabtu</td>
+                                            <td>30</td>
+                                            <td>2</td>
+                                            <td> 
+                                                <div class="dropdown bg-primary py-1 rounded-1"> 
+                                                <a class="nav-link dropdown-toggle text-white text-center" href="#" data-bs-toggle="dropdown">Edit</a>
+                                                    <ul class="dropdown-menu"> 
+                                                        <li><a class="dropdown-item" href="#">Edit</a></li>
+                                                        <li><a class="dropdown-item" href="#">Hapus</a></li>
+                                                        <li><a class="dropdown-item" href="#">Lihat</a></li> 
+                                                    </ul> 
+                                            </td>   
+                                        </tr>
+
+                                        <tr>
+                                            <td>4</td>
+                                            <td>MySQL</td>
+                                            <td>Senin dan Rabu</td>
+                                            <td>30</td>
+                                            <td>2</td>
+                                            <td> 
+                                                <div class="dropdown bg-primary py-1 rounded-1"> 
+                                                <a class="nav-link dropdown-toggle text-white text-center" href="#" data-bs-toggle="dropdown">Edit</a>
+                                                    <ul class="dropdown-menu"> 
+                                                        <li><a class="dropdown-item" href="#">Edit</a></li>
+                                                        <li><a class="dropdown-item" href="#">Hapus</a></li>
+                                                        <li><a class="dropdown-item" href="#">Lihat</a></li> 
+                                                    </ul> 
+                                            </td>   
+                                        </tr>
+
+                                        <tr>
+                                            <td>5</td>
+                                            <td>HTML dan CSS</td>
+                                            <td>Senin dan Rabu</td>
+                                            <td>25</td>
+                                            <td>5</td>
+                                            <td> 
+                                                <div class="dropdown bg-primary py-1 rounded-1"> 
+                                                <a class="nav-link dropdown-toggle text-white text-center" href="#" data-bs-toggle="dropdown">Edit</a>
+                                                    <ul class="dropdown-menu"> 
+                                                        <li><a class="dropdown-item" href="#">Edit</a></li>
+                                                        <li><a class="dropdown-item" href="#">Hapus</a></li>
+                                                        <li><a class="dropdown-item" href="#">Lihat</a></li> 
+                                                    </ul> 
+                                            </td>   
+                                        </tr>
+                                    
+                                </table>
+
+                                <nav aria-label="Page navigation"> 
+                                    <ul class="pagination d-flex align-items-center justify-content-center"> 
+                                        <li class="page-item"> 
+                                            <a class="page-link" href="#" aria-label="Previous"> 
+                                            <span aria-hidden="true">&laquo;</span> 
+                                            </a> 
+                                        </li> 
+                                        <li class="page-item">
+                                            <a class="page-link" href="#">1</a>
+                                        </li> 
+                                        <li class="page-item">
+                                            <a class="page-link" href="#">2</a>
+                                        </li> 
+                                        <li class="page-item"> 
+                                            <a class="page-link" href="#" aria-label="Next"> 
+                                            <span aria-hidden="true">&raquo;</span> 
+                                            </a> 
+                                        </li> 
+                                    </ul> 
+                                </nav>
+                            </div>
+
+                            <div class="mt-4"id="tugas">
+                                <h3 class="text-center">Tugas</h3>
+
+                                <div class="row">
+                                        <div class="col-8">
+                                            <button class="btn btn-primary ms-1 p-2"><a href="#" target="_blank" class="text-white text-decoration-none">Tambah Tugas Baru</a></button>
+                                        </div>
+
+                                        <div class="col-3">
+                                            <div class="container">
+                                                <div class="row">
+                                                    <div class="col-10">
+                                                        <form class="d-flex mt-1" role="search"> 
+                                                            <input class="form-control" type="search" placeholder="Cari..."> 
+                                                            <button class="btn btn-outline-light text-dark mt-2" type="submit">Cari</button> 
+                                                        </form> 
+                                                    </div>
+
+                                                    <div class="col-1">
+                                                        <div class="dropdown mt-3">
+                                                            <a class="dropdown-toggle text-decoration-none" href="#" data-bs-toggle="dropdown">
+                                                                <i class="bi bi-filter"></i>
+                                                                    Filter
+                                                            </a>
+                                                            <ul class="dropdown-menu">
+                                                                <li><a class="dropdown-item" href="#">
+                                                                    <label for="tanggalupload" class="form-label">Tanggal Upload</label>
+                                                                    <input type="date" class="form-control" id="tanggalupload">
+                                                                </a></li>
+                                                                <li><a class="dropdown-item" href="#">
+                                                                    <label class="form-label">
+                                                                        Status Tugas
+                                                                    </label>
+
+                                                                    <div class="form-check">
+                                                                        <input class="form-check-input" type="checkbox" id="onprogress1">
+                                                                        <label class="form-check-label" for="onprogress1">
+                                                                            On Progress
+                                                                        </label>
+                                                                    </div>
+
+                                                                    <div class="form-check">
+                                                                        <input class="form-check-input" type="checkbox" id="selesai1">
+                                                                        <label class="form-check-label" for="selesai1">
+                                                                            Selesai
+                                                                        </label>
+                                                                    </div>
+
+                                                                    <div class="form-check">
+                                                                        <input class="form-check-input" type="checkbox" id="comingsoon1">
+                                                                        <label class="form-check-label" for="onprogress1">
+                                                                            Coming Soon
+                                                                        </label>
+                                                                    </div>
+                                                                </a></li>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                           
+
+                                                <ul class="dropdown-menu">
+                                                    <li><a class="dropdown-item" href="#">Senin</a></li>
+                                                    <li><a class="dropdown-item" href="#">Selasa</a></li>
+                                                    <li><a class="dropdown-item" href="#">Rabu</a></li>
+                                                    <li><a class="dropdown-item" href="#">Kamis</a></li>
+                                                    <li><a class="dropdown-item" href="#">Jumat</a></li>
+                                                    <li><a class="dropdown-item" href="#">Sabtu</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+
+                                <table class="table table-light text-center mt-3">
+                                    <thead class="fw-bold">
+                                        <tr>
+                                            <td>No</td>
+                                            <td>Tugas</td>
+                                            <td>Kursus</td>
+                                            <td>Tanggal Upload</td>
+                                            <td>Tugas Terkirim</td>
+                                            <td>Status</td>
+
+                                        </tr>
+                                    </thead>
+
+                                        <tr>
+                                            <td>1</td>
+                                            <td>Tugas 1 JavaScript</td>
+                                            <td>Pemrograman Javascript</td>
+                                            <td>1 Oktober 2025</td>
+                                            <td>23</td>
+                                            <td> 
+                                                <div>
+                                                    <select class="form-select" id="status">
+                                                        <option value="onprogress">On Progress</option>
+                                                        <option value="selesai">Selesai</option>
+                                                        <option value="comingsoon">Coming Soon</option>
+                                                    </select>
+                                                </div> 
+                                            </td>   
+                                        </tr>
+
+                                        <tr>
+                                            <td>2</td>
+                                            <td>Tugas 3 Pemrograman C++</td>
+                                            <td>Pemrograman C++</td>
+                                            <td>2 Oktober 2025</td>
+                                            <td>15</td>
+                                            <td> 
+                                                <div>
+                                                    <select class="form-select" id="status">
+                                                        <option value="onprogress">On Progress</option>
+                                                        <option value="selesai">Selesai</option>
+                                                        <option value="comingsoon">Coming Soon</option>
+                                                    </select>
+                                                </div> 
+                                            </td>   
+                                        </tr>
+
+                                        <tr>
+                                            <td>3</td>
+                                            <td>Tugas 5 Pemrograman C#</td>
+                                            <td>Pemrograman C#</td>
+                                            <td>4 Oktober 2025</td>
+                                            <td>15</td>
+                                            <td> 
+                                               <div>
+                                                    <select class="form-select" id="status">
+                                                        <option value="onprogress">On Progress</option>
+                                                        <option value="selesai">Selesai</option>
+                                                        <option value="comingsoon">Coming Soon</option>
+                                                    </select>
+                                                </div> 
+                                            </td>   
+                                        </tr>
+
+                                        <tr>
+                                            <td>4</td>
+                                            <td>Tugas 2 JavaScript</td>
+                                            <td>Pemrograman JavaScript</td>
+                                            <td>4 Oktober 2025</td>
+                                            <td>17</td>
+                                            <td> 
+                                                <div>
+                                                    <select class="form-select" id="status">
+                                                        <option value="onprogress">On Progress</option>
+                                                        <option value="selesai">Selesai</option>
+                                                        <option value="comingsoon">Coming Soon</option>
+                                                    </select>
+                                                </div> 
+                                            </td>   
+                                        </tr>
+
+                                        <tr>
+                                            <td>5</td>
+                                            <td>Tugas 1 HTML dan CSS</td>
+                                            <td>HTML dan CSS</td>
+                                            <td>6 Oktober 2025</td>
+                                            <td>5</td>
+                                            <td> 
+                                                <div>
+                                                    <select class="form-select" id="status">
+                                                        <option value="onprogress">On Progress</option>
+                                                        <option value="selesai">Selesai</option>
+                                                        <option value="comingsoon">Coming Soon</option>
+                                                    </select>
+                                                </div> 
+                                            </td>   
+                                        </tr>
+                                    
+                                </table>
+
+                                <nav aria-label="Page navigation"> 
+                                    <ul class="pagination d-flex align-items-center justify-content-center"> 
+                                        <li class="page-item"> 
+                                            <a class="page-link" href="#" aria-label="Previous"> 
+                                            <span aria-hidden="true">&laquo;</span> 
+                                            </a> 
+                                        </li> 
+                                        <li class="page-item">
+                                            <a class="page-link" href="#">1</a>
+                                        </li> 
+                                        <li class="page-item">
+                                            <a class="page-link" href="#">2</a>
+                                        </li> 
+                                        <li class="page-item">
+                                            <a class="page-link" href="#">3</a>
+                                        </li> 
+                                        <li class="page-item"> 
+                                            <a class="page-link" href="#" aria-label="Next"> 
+                                            <span aria-hidden="true">&raquo;</span> 
+                                            </a> 
+                                        </li> 
+                                    </ul> 
+                                </nav>
+                            </div>
+
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script> 
+</body> 
+</html>
